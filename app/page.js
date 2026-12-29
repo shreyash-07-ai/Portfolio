@@ -41,20 +41,20 @@ export default function Home() {
 
       <section id="top" className="hero shell">
         <div className="hero-copy">
-          <p className="eyebrow">AI / ML ENGINEER • DATA ANALYTICS • DATA ENGINEER</p>
-          <h1>Building intelligent products from <span>data to deployment.</span></h1>
+          <p className="eyebrow">AI / ML ENGINEER  ·  GENERATIVE AI  ·  PYTHON</p>
+          <h1>Hello, I&apos;m <span>Shreyash Musmade.</span></h1>
           <p className="hero-text">
-            I&apos;m Shreyash Musmade, an AIML engineer focused on machine learning,
-            Generative AI, RAG systems, analytics and interactive dashboards.
+            I build practical AI solutions across machine learning, Generative AI, RAG systems and data analytics — from the first experiment to a usable product.
           </p>
           <div className="hero-actions">
             <a className="button primary" href="#projects">Explore Projects ↓</a>
             <a className="button ghost" href={profile.linkedin} target="_blank" rel="noreferrer">LinkedIn ↗</a>
           </div>
+          <div className="hero-tags" aria-label="Core technologies"><span>Python</span><span>Machine Learning</span><span>Generative AI</span><span>RAG</span><span>SQL</span></div>
           <div className="stats">
-            <div><strong>{projects.length}</strong><span>featured projects</span></div>
-            <div><strong>AI + BI</strong><span>technical focus</span></div>
-            <div><strong>SPPU</strong><span>BE AIML</span></div>
+            <div><strong>{projects.length.toString().padStart(2, "0")}</strong><span>featured projects</span></div>
+            <div><strong>{researchPapers.length.toString().padStart(2, "0")}</strong><span>research papers</span></div>
+            <div><strong>{certifications.length.toString().padStart(2, "0")}</strong><span>certifications</span></div>
           </div>
         </div>
 
@@ -67,8 +67,8 @@ export default function Home() {
             <div className="profile-accent"></div>
             <img src={profile.image} alt="Portrait of Shreyash Musmade" className="profile-image" />
             <div className="profile-label">
-              <span>Currently</span>
-              <strong>Building AI systems</strong>
+              <span>FOCUS</span>
+              <strong>Building useful AI systems</strong>
             </div>
           </div>
           {profile.resume && (
